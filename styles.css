@@ -1,0 +1,130 @@
+*{
+    box-sizing: border-box;
+    text-decoration: none;
+    overflow-x: hidden; 
+}
+img {
+    max-width: 100%;
+    vertical-align: middle;
+}
+.task_3 .col a {
+    background: linear-gradient(90deg,#00bfff,#6f00ff);
+    padding: 15px 25px;
+    border-radius: 10px;
+    color: #fff;
+    margin-top: 25px;
+    align-self: center;
+    display: inline-block;
+
+}
+.container{
+    margin: 50px auto;
+    max-width: 80vw;
+}
+
+.row {
+    display: flex;
+    border: 3px solid red;
+}
+.indent {
+    padding-top: 50px;
+    padding-bottom: 50px;
+} 
+.col {
+    width: 25%;
+    margin: 15px;
+    padding: 15px;
+    text-align: center;
+    font-size: 45px;
+}
+.task_1 .elem_1{
+    order: 4;
+
+}
+.task_1 .col{
+    color: #fff;
+    background: linear-gradient(90deg,#00bfff,#6f00ff);
+    font-weight: 700;
+
+}
+.task_2 .row {
+    align-items: center;
+}
+
+.task_2 .elem_1{
+    width: 350px;
+    height: 350px;
+    color: #fff;
+    background: linear-gradient(90deg,#00bfff,#6f00ff);
+    font-weight: 700;
+
+}
+.task_2 .elem_2{
+    flex-grow: 1;
+    background: none;
+    font-size: 20px;
+    text-align: left;
+    background-color: rgba(0, 0, 0, 0.1);
+
+}
+.task_3 .col {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    background-color: rgba(0, 0, 0, 0.1);
+
+}
+.task_3 .col p{
+    flex: 1 1 auto;
+    margin: 0;
+    font-size: 15px;
+}
+
+.task_4 .col{
+    background: linear-gradient(90deg, #00bfff, #6f00ff);
+    color: #fff;
+}
+
+.task_4 .elem_1{
+    width: 200px;
+
+}
+.task_4 .elem_2{
+    flex-grow: 1;
+}
+.task_4 .elem_3{
+    width: 150px;
+}
+.task_4 .elem_4{
+    width: 150px;
+}
+
+
+.task_5 .col{
+    font-size: 16px;
+    background: linear-gradient(90deg, #00bfff, #6f00ff);
+    color: #fff;
+    padding: 15px;
+    margin: 10px;
+
+}
+
+
+.task_5 .elem_2{
+    flex: 1;
+    align-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+.task_5 .elem_3{
+    flex: 1;
+    /* align-self: flex-start; */
+    width: 150px;
+}
+.task_5 .elem_4{
+    flex: 1;
+    align-self: flex-end;
+}
